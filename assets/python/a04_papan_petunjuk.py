@@ -73,19 +73,24 @@ def build_sign(export_glb: bool = True):
         "Mat_Sign_Stripe", (0.78, 0.56, 0.12, 1.0), metallic=0.1, roughness=0.35, emission_strength=0.4
     )
 
+    # Baseplate kiri & kanan (sedikit di belakang papan)
     for side, x in enumerate((-0.65, 0.65)):
-        add_box(col, f"Baseplate_{side}", (0.28, 0.28, 0.04), (x, 0.0, 0.02), mat=mat_metal_dark, bevel_width=0.008)
-        add_box(col, f"Pole_{side}", (0.08, 0.08, 1.85), (x, 0.0, 0.945), mat=mat_metal_dark, bevel_width=0.006)
+        add_box(col, f"Baseplate_{side}", (0.28, 0.28, 0.04), (x, -0.08, 0.02), mat=mat_metal_dark, bevel_width=0.008)
+        add_box(col, f"Pole_{side}", (0.08, 0.08, 1.82), (x, -0.08, 0.93), mat=mat_metal_dark, bevel_width=0.006)
 
+    # Papan utama (menghadap +Y, sedikit mendongak ke pemain)
     board_z = 1.68
     board_rot = (-8.0, 0.0, 0.0)
     add_box(col, "Sign_Frame", (1.66, 0.07, 0.54), (0.0, 0.0, board_z), board_rot, mat=mat_metal_dark, bevel_width=0.01)
-    add_box(col, "Sign_Face", (1.58, 0.03, 0.46), (0.0, 0.028, board_z), board_rot, mat=mat_panel, bevel_width=0.004)
+    add_box(col, "Sign_Face", (1.56, 0.03, 0.44), (0.0, 0.028, board_z), board_rot, mat=mat_panel, bevel_width=0.004)
 
-    add_box(col, "Arrow_Bar", (0.55, 0.015, 0.06), (-0.12, 0.046, board_z - 0.05), board_rot, mat=mat_stripe)
-    add_box(col, "Arrow_Head_Top", (0.22, 0.015, 0.06), (0.16, 0.046, board_z + 0.01), (-8.0, -38.0, 0.0), mat=mat_stripe)
-    add_box(col, "Arrow_Head_Bot", (0.22, 0.015, 0.06), (0.16, 0.046, board_z - 0.11), (-8.0, 38.0, 0.0), mat=mat_stripe)
-    add_box(col, "Bottom_Trim", (1.58, 0.015, 0.035), (0.0, 0.046, board_z - 0.19), board_rot, mat=mat_stripe)
+    # Panah mengarah ke KANAN (+X) — pusat di board_z
+    add_box(col, "Arrow_Bar", (0.62, 0.016, 0.065), (-0.16, 0.047, board_z), board_rot, mat=mat_stripe)
+    add_box(col, "Arrow_Head_Top", (0.26, 0.016, 0.065), (0.22, 0.047, board_z + 0.065), (-8.0, 38.0, 0.0), mat=mat_stripe)
+    add_box(col, "Arrow_Head_Bot", (0.26, 0.016, 0.065), (0.22, 0.047, board_z - 0.065), (-8.0, -38.0, 0.0), mat=mat_stripe)
+
+    # Garis aksen bawah pas di dalam frame
+    add_box(col, "Bottom_Trim", (1.44, 0.016, 0.028), (0.0, 0.047, board_z - 0.18), board_rot, mat=mat_stripe)
 
     if export_glb:
         out_path = get_repo_export_path()
