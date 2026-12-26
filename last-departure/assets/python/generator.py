@@ -1,11 +1,4 @@
-"""
-A-06  GENERATOR  (Level 2 - ruang generator)
-Cara pakai :  python generator.py   ->  menghasilkan ../models/generator.glb
 
-Fungsi di game: sumber listrik untuk radio. Menyala saat tuas ditarik
-(skrip Godot: generator.gd). Ukuran dalam METER, sumbu Y = atas,
-sisi depan model menghadap +Z.
-"""
 from pustaka_3d import (balok, silinder, bahan, Bagian, simpan_glb,
                         gabung, translasi, rotasi_x, rotasi_z)
 

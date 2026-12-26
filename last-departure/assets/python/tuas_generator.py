@@ -1,16 +1,3 @@
-"""
-A-07  TUAS GENERATOR  (Level 2 - ruang generator)
-Cara pakai :  python tuas_generator.py   ->  ../models/tuas_generator.glb
-
-Objek interaksi: pemain menarik tuas -> generator menyala (skrip Godot:
-tuas_generator.gd). Model dibagi 2 bagian:
-   "Dudukan" : kotak penopang, DIAM.
-   "Tuas"    : batang + bola merah, BERGERAK (diputar di Godot).
-
-KUNCI PENTING (materi transformasi): titik pusat bagian "Tuas" diletakkan
-tepat di poros engsel. Di Godot, rotasi selalu terhadap titik pusat node,
-jadi tuas akan berputar di engselnya, bukan di tengah batang.
-"""
 from pustaka_3d import balok, silinder, bahan, Bagian, simpan_glb, translasi
 
 ABU    = bahan(0.35, 0.37, 0.40, metalik=0.6, kasar=0.5)

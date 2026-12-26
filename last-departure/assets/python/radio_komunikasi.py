@@ -1,11 +1,3 @@
-"""
-A-08  RADIO KOMUNIKASI  (Level 1-2 - ruang radio)
-Cara pakai :  python radio_komunikasi.py   ->  ../models/radio_komunikasi.glb
-
-Fungsi di game: alat mengirim sinyal bantuan (skrip Godot: radio.gd).
-Bagian "Lampu" dipisah agar warnanya bisa diganti saat listrik menyala.
-Sisi depan radio menghadap +Z.
-"""
 from pustaka_3d import (balok, silinder, bahan, Bagian, simpan_glb,
                         gabung, translasi, rotasi_x, rotasi_z)
 
