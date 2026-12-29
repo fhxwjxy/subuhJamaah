@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c445f1y4ixwx7"
-path="res://.godot/imported/tuas_generator.glb-b02b53c7edfa4bef7d6dc39459970a07.scn"
+uid="uid://gjg060y0x3au"
+path="res://.godot/imported/Tuas_generator.glb-9ec111343b829372023d6d6db52bc0d8.scn"
 
 [deps]
 
-source_file="res://assets/exported/tuas_generator.glb"
-dest_files=["res://.godot/imported/tuas_generator.glb-b02b53c7edfa4bef7d6dc39459970a07.scn"]
+source_file="res://assets/exported/Tuas_generator.glb"
+dest_files=["res://.godot/imported/Tuas_generator.glb-9ec111343b829372023d6d6db52bc0d8.scn"]
 
 [params]
 

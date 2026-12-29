@@ -3,7 +3,7 @@ import os
 import bpy
 
 ASSET_NAME = "TuasGenerator"
-EXPORT_FILENAME = "tuas_generator.glb"
+EXPORT_FILENAME = "Tuas_generator.glb"
 
 def reset_scene():
     for obj in list(bpy.data.objects):

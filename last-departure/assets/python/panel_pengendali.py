@@ -3,7 +3,7 @@ import os
 import bpy
 
 ASSET_NAME = "PanelPengendali"
-EXPORT_FILENAME = "panel_pengendali.glb"
+EXPORT_FILENAME = "Panel_pengendali.glb"
 def reset_scene():
     for obj in list(bpy.data.objects):
         bpy.data.objects.remove(obj, do_unlink=True)

@@ -3,7 +3,7 @@ import os
 import bpy
 
 ASSET_NAME = "RadioKomunikasi"
-EXPORT_FILENAME = "radio_komunikasi.glb"
+EXPORT_FILENAME = "Radio_komunikasi.glb"
 
 def reset_scene():
     for obj in list(bpy.data.objects):
