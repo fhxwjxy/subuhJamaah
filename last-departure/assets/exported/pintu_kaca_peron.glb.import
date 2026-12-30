@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://jlrtqtko5f16"
-path="res://.godot/imported/pintu_kaca_peron.glb-da01b0a6cc3353e372f5ea8b876f4cef.scn"
+uid="uid://cnhh1bfcqytw2"
+path="res://.godot/imported/Pintu_kaca_peron.glb-df3b2e1e27903f07ce08d48ea884f1d3.scn"
 
 [deps]
 
-source_file="res://assets/exported/pintu_kaca_peron.glb"
-dest_files=["res://.godot/imported/pintu_kaca_peron.glb-da01b0a6cc3353e372f5ea8b876f4cef.scn"]
+source_file="res://assets/exported/Pintu_kaca_peron.glb"
+dest_files=["res://.godot/imported/Pintu_kaca_peron.glb-df3b2e1e27903f07ce08d48ea884f1d3.scn"]
 
 [params]
 
