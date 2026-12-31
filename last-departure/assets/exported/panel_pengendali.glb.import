@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b5rrgka4j2hg0"
-path="res://.godot/imported/Panel_pengendali.glb-0b6fd424623ec09b2afea6e8cc182c29.scn"
+path="res://.godot/imported/panel_pengendali.glb-c3003e506224f6b92b53862e15a1f0f0.scn"
 
 [deps]
 
-source_file="res://assets/exported/Panel_pengendali.glb"
-dest_files=["res://.godot/imported/Panel_pengendali.glb-0b6fd424623ec09b2afea6e8cc182c29.scn"]
+source_file="res://assets/exported/panel_pengendali.glb"
+dest_files=["res://.godot/imported/panel_pengendali.glb-c3003e506224f6b92b53862e15a1f0f0.scn"]
 
 [params]
 
